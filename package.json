@@ -10,7 +10,8 @@
     "start": "electron .",
     "test": "node --test test/core.test.js",
     "dist": "electron-builder --win --x64 --publish never",
-    "test:uygulama": "node test/uygulama.js"
+    "test:uygulama": "node test/uygulama.js",
+    "dist:linux": "electron-builder --linux --publish never"
   },
   "build": {
     "appId": "tr.kocaelifenlisesi.spellingbee",
@@ -34,6 +35,30 @@
     },
     "portable": {
       "artifactName": "KFL-Spelling-Bee.exe"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "deb",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "executableName": "kfl-spelling-bee",
+      "icon": "build/icon.png",
+      "category": "Education",
+      "maintainer": "Orhan Tahir Özata <orhantahirozata-cmyk@users.noreply.github.com>",
+      "synopsis": "Kocaeli Fen Lisesi Spelling Bee turnuvası",
+      "artifactName": "KFL-Spelling-Bee-linux-${arch}.${ext}"
     }
   },
   "dependencies": {
@@ -45,5 +70,6 @@
     "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "playwright-core": "^1.66.1"
-  }
+  },
+  "homepage": "https://github.com/orhantahirozata-cmyk/kfl-spelling-bee"
 }

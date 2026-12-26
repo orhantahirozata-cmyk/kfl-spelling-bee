@@ -1,0 +1,63 @@
+name: Linux paketleri
+on:
+  workflow_dispatch:
+    inputs:
+      surum:
+        description: Denemeler geçerse paketlerin ekleneceği yayın (boşsa yayınlanmaz)
+        default: ''
+permissions:
+  contents: read
+jobs:
+  derle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm test
+      - run: npm run dist:linux
+      - run: ls -la dist && for f in dist/*.deb; do dpkg-deb -I "$f"; done
+      - uses: actions/upload-artifact@v4
+        with: { name: paketler, path: "dist/*.deb\ndist/*.AppImage", if-no-files-found: error, compression-level: 0 }
+  dene:
+    needs: derle
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { makine: ubuntu-24.04, deb: amd64, app: x86_64 }
+          - { makine: ubuntu-24.04-arm, deb: arm64, app: arm64 }
+    runs-on: ${{ matrix.makine }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --ignore-scripts
+      - uses: actions/download-artifact@v4
+        with: { name: paketler, path: dist }
+      - run: sudo apt-get update -q && sudo apt-get install -yq xvfb openbox ./dist/KFL-Spelling-Bee-linux-${{ matrix.deb }}.deb
+      - name: Kurulan uygulamayı uçtan uca dene
+        run: |
+          uname -m
+          xvfb-run -a -s "-screen 0 1600x1000x24" sh -c 'openbox & sleep 1; node test/uygulama.js "/opt/KFL Spelling Bee/kfl-spelling-bee"'
+      - name: AppImage açılıyor mu
+        run: |
+          chmod +x dist/*${{ matrix.app }}.AppImage
+          xvfb-run -a sh -c 'APPIMAGE_EXTRACT_AND_RUN=1 timeout 20 ./dist/KFL-Spelling-Bee-linux-${{ matrix.app }}.AppImage --user-data-dir=/tmp/ai & sleep 14; pgrep -af "type=renderer.*tmp/ai|tmp/ai.*type=renderer"'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "ekran-${{ matrix.deb }}", path: /tmp/kfl-*/sh/*.png }
+  yayinla:
+    needs: dene
+    if: inputs.surum != ''
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: paketler, path: dist }
+      - run: gh release upload "$SURUM" dist/*.deb dist/*.AppImage --clobber --repo "$GITHUB_REPOSITORY"
+        env: { GH_TOKEN: "${{ github.token }}", SURUM: "${{ inputs.surum }}" }
