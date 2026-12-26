@@ -1,0 +1,538 @@
+# kolay
+animal|i|hayvan|The elephant is a very large animal.
+answer|i|cevap|Please write your answer on the board.
+apple|i|elma|She eats an apple every morning.
+autumn|i|sonbahar|Leaves fall from the trees in autumn.
+balloon|i|balon|The child was holding a red balloon.
+banana|i|muz|He put a banana in his lunch box.
+beach|i|plaj|We played volleyball on the beach.
+because|z|çünkü|I stayed home because I was ill.
+believe|f|inanmak|I believe you are telling the truth.
+bicycle|i|bisiklet|He rides his bicycle to school.
+birthday|i|doğum günü|Her birthday is in March.
+bottle|i|şişe|There is a bottle of water on the table.
+breakfast|i|kahvaltı|We had eggs for breakfast.
+bridge|i|köprü|The bridge connects two continents.
+brother|i|erkek kardeş|My brother is older than me.
+butter|i|tereyağı|Spread some butter on the bread.
+butterfly|i|kelebek|A butterfly landed on the flower.
+camera|i|fotoğraf makinesi|She took the photo with an old camera.
+candle|i|mum|We lit a candle when the power went out.
+carrot|i|havuç|The rabbit is eating a carrot.
+castle|i|kale|The castle stands on top of the hill.
+chair|i|sandalye|Please sit on this chair.
+cheese|i|peynir|I would like some cheese in my sandwich.
+children|i|çocuklar|The children are playing in the garden.
+chocolate|i|çikolata|This cake is made with dark chocolate.
+circle|i|daire|Draw a circle in your notebook.
+classroom|i|sınıf|Our classroom is on the second floor.
+clever|s|zeki|The clever student solved the puzzle.
+cloud|i|bulut|There is not a single cloud in the sky.
+coffee|i|kahve|My father drinks coffee without sugar.
+country|i|ülke|Which country would you like to visit?
+cousin|i|kuzen|My cousin lives in Ankara.
+daughter|i|kız evlat|Their daughter is a doctor.
+december|i|aralık ayı|It often snows in December.
+dentist|i|diş hekimi|The dentist checked my teeth.
+dinner|i|akşam yemeği|We had fish for dinner.
+doctor|i|doktor|You should see a doctor.
+dolphin|i|yunus|A dolphin jumped out of the water.
+dream|i|rüya|I had a strange dream last night.
+early|z|erken|She gets up early on weekdays.
+elephant|i|fil|An elephant never forgets.
+engine|i|motor|The engine of the car is very quiet.
+evening|i|akşam|We went for a walk in the evening.
+family|i|aile|My family is going on holiday.
+famous|s|ünlü|He is a famous football player.
+farmer|i|çiftçi|The farmer grows tomatoes.
+finger|i|parmak|I cut my finger with a knife.
+flower|i|çiçek|This flower smells wonderful.
+forest|i|orman|There are many pine trees in the forest.
+friend|i|arkadaş|She is my best friend.
+garden|i|bahçe|There is a cat in the garden.
+giraffe|i|zürafa|The giraffe has a very long neck.
+glasses|i|gözlük|I cannot read without my glasses.
+grandmother|i|büyükanne|My grandmother makes delicious soup.
+guitar|i|gitar|He plays the guitar in a band.
+hammer|i|çekiç|Use a hammer to hit the nail.
+happy|s|mutlu|They were happy to see us.
+healthy|s|sağlıklı|Fruit is a healthy snack.
+holiday|i|tatil|We spent our holiday in Antalya.
+honey|i|bal|Bees make honey from flowers.
+horse|i|at|She learned to ride a horse.
+hospital|i|hastane|The hospital is near the station.
+hundred|i|yüz (sayı)|There are a hundred students in the hall.
+hungry|s|aç|I am hungry, let us eat something.
+island|i|ada|They live on a small island.
+january|i|ocak ayı|The school term ends in January.
+kitchen|i|mutfak|Mum is cooking in the kitchen.
+knife|i|bıçak|Be careful with that sharp knife.
+ladder|i|merdiven|He climbed the ladder to reach the roof.
+language|i|dil|English is a global language.
+laugh|f|gülmek|His jokes always make me laugh.
+lemon|i|limon|Add some lemon to your tea.
+letter|i|harf, mektup|She wrote a letter to her friend.
+library|i|kütüphane|You must be quiet in the library.
+listen|f|dinlemek|Listen carefully to the teacher.
+market|i|pazar|We buy vegetables at the market.
+mirror|i|ayna|She looked at herself in the mirror.
+money|i|para|I am saving money for a new phone.
+monkey|i|maymun|The monkey is climbing the tree.
+morning|i|sabah|I drink tea in the morning.
+mother|i|anne|My mother is a teacher.
+mountain|i|dağ|They climbed the highest mountain.
+museum|i|müze|The museum is closed on Mondays.
+music|i|müzik|I listen to music while I study.
+number|i|sayı|Seven is my lucky number.
+ocean|i|okyanus|The ocean is full of life.
+orange|i|portakal|He peeled an orange.
+paper|i|kâğıt|I need a sheet of paper.
+parrot|i|papağan|The parrot can say a few words.
+pencil|i|kurşun kalem|May I borrow your pencil?
+people|i|insanlar|Many people came to the concert.
+picture|i|resim|There is a picture on the wall.
+pocket|i|cep|The keys are in my pocket.
+police|i|polis|The police arrived in five minutes.
+potato|i|patates|I would like a baked potato.
+present|i|hediye|She opened her birthday present.
+rabbit|i|tavşan|The rabbit ran into its hole.
+rainbow|i|gökkuşağı|A rainbow appeared after the storm.
+river|i|nehir|The river flows into the sea.
+sandwich|i|sandviç|I made a cheese sandwich.
+school|i|okul|Our school has a large garden.
+scissors|i|makas|Cut the paper with scissors.
+september|i|eylül ayı|Schools open in September.
+sister|i|kız kardeş|My sister plays the piano.
+spider|i|örümcek|A spider has eight legs.
+spring|i|ilkbahar|Flowers bloom in spring.
+square|i|kare|A square has four equal sides.
+station|i|istasyon|The train leaves the station at nine.
+student|i|öğrenci|Every student has a locker.
+summer|i|yaz|We swim every day in summer.
+sugar|i|şeker|Do you take sugar in your tea?
+teacher|i|öğretmen|The teacher explained the rule again.
+thirsty|s|susamış|I was thirsty after the race.
+tiger|i|kaplan|The tiger is hiding in the grass.
+tomato|i|domates|Slice the tomato for the salad.
+towel|i|havlu|Take a towel to the pool.
+turtle|i|kaplumbağa|The turtle walks very slowly.
+umbrella|i|şemsiye|Take an umbrella, it is raining.
+vegetable|i|sebze|Spinach is a green vegetable.
+village|i|köy|My grandparents live in a village.
+water|i|su|Drink plenty of water.
+weather|i|hava durumu|The weather is lovely today.
+wednesday|i|çarşamba|We have a test on Wednesday.
+window|i|pencere|Please open the window.
+winter|i|kış|We go skiing in winter.
+yellow|s|sarı|Bees are black and yellow.
+yesterday|z|dün|I met her yesterday.
+# orta
+abroad|z|yurt dışında|She wants to study abroad.
+absence|i|yokluk, devamsızlık|His absence was noticed by the teacher.
+accident|i|kaza|Nobody was hurt in the accident.
+achieve|f|başarmak|You can achieve your goals with hard work.
+address|i|adres|Write your address on the envelope.
+advertisement|i|reklam|I saw the advertisement on television.
+advice|i|tavsiye|He gave me some useful advice.
+afraid|s|korkmuş|She is afraid of spiders.
+ancient|s|antik, çok eski|We visited the ancient city of Ephesus.
+appearance|i|görünüş|Do not judge people by their appearance.
+appointment|i|randevu|I have an appointment at ten.
+argument|i|tartışma|They had an argument about money.
+astronaut|i|astronot|The astronaut walked on the moon.
+athlete|i|atlet, sporcu|The athlete won a gold medal.
+attention|i|dikkat|Pay attention to the instructions.
+audience|i|seyirci|The audience clapped for ten minutes.
+available|s|mevcut, uygun|There are no tickets available.
+average|i|ortalama|The class average was seventy.
+balance|i|denge|She lost her balance and fell.
+bargain|i|kelepir; pazarlık|This jacket was a real bargain.
+beautiful|s|güzel|What a beautiful view!
+beginning|i|başlangıç|The beginning of the film was boring.
+behave|f|davranmak|Please behave in the library.
+biology|i|biyoloji|We studied cells in biology.
+blanket|i|battaniye|She covered the baby with a blanket.
+business|i|iş, işletme|He runs a small business.
+calendar|i|takvim|Mark the date on your calendar.
+captain|i|kaptan|The captain spoke to the team.
+careful|s|dikkatli|Be careful when you cross the road.
+ceiling|i|tavan|The lamp hangs from the ceiling.
+celebrate|f|kutlamak|We celebrate Republic Day in October.
+century|i|yüzyıl|The mosque was built in the sixteenth century.
+challenge|i|zorluk, meydan okuma|Learning Chinese is a real challenge.
+character|i|karakter|My favourite character is the detective.
+chemistry|i|kimya|We did an experiment in chemistry.
+comfortable|s|rahat|This sofa is very comfortable.
+committee|i|kurul, komite|The committee will meet on Friday.
+communicate|f|iletişim kurmak|Dolphins communicate with sounds.
+competition|i|yarışma|She won the spelling competition.
+complain|f|şikâyet etmek|They complain about the noise.
+concentrate|f|odaklanmak|I cannot concentrate with the radio on.
+confident|s|özgüvenli|He felt confident before the exam.
+continue|f|devam etmek|We will continue after lunch.
+courage|i|cesaret|It takes courage to speak in public.
+cupboard|i|dolap|The plates are in the cupboard.
+curious|s|meraklı|Scientists are curious about everything.
+customer|i|müşteri|The customer asked for a refund.
+dangerous|s|tehlikeli|It is dangerous to swim here.
+decision|i|karar|It was a difficult decision.
+delicious|s|lezzetli|The dessert was delicious.
+description|i|tanım, betimleme|She gave a clear description of the man.
+desert|i|çöl|Camels can live in the desert.
+different|s|farklı|The twins have different hobbies.
+difficult|s|zor|The last question was difficult.
+disappear|f|kaybolmak|The sun began to disappear behind the hills.
+disappointed|s|hayal kırıklığına uğramış|I was disappointed with the result.
+discover|f|keşfetmek|They hope to discover a new planet.
+disease|i|hastalık|The vaccine protects us from the disease.
+earthquake|i|deprem|The earthquake lasted forty seconds.
+education|i|eğitim|Education opens many doors.
+electricity|i|elektrik|The house has no electricity.
+emergency|i|acil durum|Call this number in an emergency.
+encourage|f|cesaretlendirmek|Good teachers encourage their students.
+environment|i|çevre|We must protect the environment.
+equipment|i|ekipman|The laboratory has modern equipment.
+exercise|i|egzersiz, alıştırma|Regular exercise keeps you fit.
+expensive|s|pahalı|That watch is too expensive.
+experience|i|deneyim|She has ten years of experience.
+experiment|i|deney|The experiment failed twice.
+explain|f|açıklamak|Can you explain this rule?
+february|i|şubat ayı|February is the shortest month.
+foreign|s|yabancı|He speaks two foreign languages.
+fortunately|z|neyse ki|Fortunately, nobody was injured.
+furniture|i|mobilya|They bought new furniture.
+generous|s|cömert|My uncle is a generous man.
+geography|i|coğrafya|We learn about maps in geography.
+government|i|hükümet|The government announced a new law.
+guarantee|i|garanti|The phone has a two-year guarantee.
+height|i|yükseklik, boy|What is the height of the tower?
+history|i|tarih|History is my favourite subject.
+immediately|z|hemen|Come here immediately.
+imagine|f|hayal etmek|Imagine a world without war.
+important|s|önemli|Sleep is important for your health.
+information|i|bilgi|You can find more information online.
+instrument|i|enstrüman, alet|Which instrument do you play?
+interesting|s|ilginç|I read an interesting article.
+invitation|i|davetiye|I received an invitation to the wedding.
+journey|i|yolculuk|The journey took six hours.
+knowledge|i|bilgi|Reading increases your knowledge.
+laboratory|i|laboratuvar|Do not eat in the laboratory.
+machine|i|makine|The washing machine is broken.
+measure|f|ölçmek|Measure the length of the table.
+medicine|i|ilaç, tıp|Take this medicine twice a day.
+message|i|mesaj|I sent you a message.
+mystery|i|gizem|The case is still a mystery.
+nervous|s|gergin, heyecanlı|I was nervous before the interview.
+opinion|i|görüş|In my opinion, the book is better.
+opposite|s|zıt, karşı|The bank is on the opposite side.
+patient|s|sabırlı|A teacher must be patient.
+physics|i|fizik|Physics explains how things move.
+pleasure|i|zevk|It was a pleasure to meet you.
+popular|s|popüler|Football is a popular sport.
+prepare|f|hazırlamak|We must prepare for the exam.
+president|i|başkan, cumhurbaşkanı|The president gave a speech.
+probably|z|muhtemelen|It will probably rain tomorrow.
+promise|f|söz vermek|I promise to help you.
+quality|i|kalite|This shop sells quality products.
+quarter|i|çeyrek|It is quarter past nine.
+receive|f|almak|Did you receive my email?
+recipe|i|yemek tarifi|This is my grandmother's recipe.
+remember|f|hatırlamak|I cannot remember his name.
+restaurant|i|restoran|The restaurant was full.
+science|i|bilim|Science changes our lives.
+secretary|i|sekreter|The secretary answered the phone.
+separate|s|ayrı|They sleep in separate rooms.
+similar|s|benzer|Our opinions are similar.
+skeleton|i|iskelet|The human skeleton has 206 bones.
+society|i|toplum|Everyone has a role in society.
+special|s|özel|Today is a special day.
+stomach|i|mide|My stomach hurts.
+strength|i|güç|He does not have the strength to lift it.
+success|i|başarı|Success comes with patience.
+surprise|i|sürpriz|The party was a surprise.
+temperature|i|sıcaklık|The temperature dropped below zero.
+thunder|i|gök gürültüsü|The dog is afraid of thunder.
+tomorrow|z|yarın|The match is tomorrow.
+tongue|i|dil (organ)|I burnt my tongue on the soup.
+treasure|i|hazine|The pirates buried the treasure.
+unusual|s|sıra dışı|He has an unusual hobby.
+valuable|s|değerli|This is a valuable painting.
+volunteer|i|gönüllü|She works as a volunteer at the shelter.
+weight|i|ağırlık|The weight of the bag is ten kilos.
+# zor
+accommodation|i|konaklama|The price includes accommodation.
+accompany|f|eşlik etmek|An adult must accompany the children.
+accomplish|f|başarmak, gerçekleştirmek|We hope to accomplish a great deal today.
+acknowledge|f|kabul etmek|He refused to acknowledge his mistake.
+acquaintance|i|tanıdık|She is an acquaintance from work.
+acquire|f|edinmek|Children acquire language quickly.
+adolescent|i|ergen|The book is written for the adolescent reader.
+aggressive|s|saldırgan|The dog became aggressive.
+algorithm|i|algoritma|The algorithm sorts the list in seconds.
+alliance|i|ittifak|The two countries formed an alliance.
+amateur|s|amatör|He is an amateur photographer.
+ambitious|s|hırslı|She is an ambitious young scientist.
+analysis|i|analiz|The analysis of the data took a week.
+anniversary|i|yıl dönümü|Today is their wedding anniversary.
+anonymous|s|anonim|The donation was anonymous.
+anxiety|i|kaygı|Breathing slowly can reduce anxiety.
+apparent|s|belirgin|It was apparent that he was tired.
+appreciate|f|takdir etmek|I appreciate your help.
+approximately|z|yaklaşık olarak|The trip takes approximately two hours.
+architecture|i|mimarlık|She studied architecture in Istanbul.
+atmosphere|i|atmosfer|The atmosphere protects the Earth.
+barrier|i|engel|Language can be a barrier.
+beneficial|s|yararlı|Exercise is beneficial for the heart.
+boundary|i|sınır|The river marks the boundary.
+brilliant|s|parlak, zekice|That is a brilliant idea.
+bureau|i|büro|The bureau collects weather data.
+campaign|i|kampanya|The school started a recycling campaign.
+catastrophe|i|felaket|The flood was a catastrophe for the town.
+category|i|kategori|She won in the junior category.
+cemetery|i|mezarlık|The old cemetery is behind the church.
+collaborate|f|iş birliği yapmak|The two teams will collaborate on the project.
+colleague|i|meslektaş|A colleague of mine speaks Japanese.
+commemorate|f|anmak|We commemorate the heroes every year.
+compulsory|s|zorunlu|English is a compulsory subject.
+conscience|i|vicdan|His conscience would not let him sleep.
+conscious|s|bilinçli|The patient is conscious now.
+consequence|i|sonuç|Pollution is a consequence of human activity.
+controversial|s|tartışmalı|It was a controversial decision.
+convenient|s|elverişli|Is Monday convenient for you?
+correspondence|i|yazışma|Their correspondence lasted for years.
+criticism|i|eleştiri|He does not accept criticism.
+curriculum|i|müfredat|Coding is now part of the curriculum.
+deceive|f|aldatmak|Appearances can deceive you.
+definitely|z|kesinlikle|I will definitely come.
+descendant|i|torun, soyundan gelen|He is a descendant of a famous poet.
+desperate|s|çaresiz|They were desperate for water.
+determination|i|kararlılık|Her determination impressed everyone.
+dilemma|i|ikilem|I am facing a dilemma.
+disastrous|s|felaket niteliğinde|The storm had disastrous effects.
+discipline|i|disiplin|Success requires discipline.
+efficient|s|verimli|This engine is very efficient.
+eligible|s|uygun, hak kazanan|You are eligible for a scholarship.
+embarrassed|s|mahcup, utanmış|I was embarrassed by my mistake.
+enthusiasm|i|coşku, heves|She talks about science with enthusiasm.
+enormous|s|muazzam|They live in an enormous house.
+entrepreneur|i|girişimci|The young entrepreneur started two companies.
+essential|s|temel, gerekli|Water is essential for life.
+evidence|i|kanıt|There is no evidence for that claim.
+exaggerate|f|abartmak|Do not exaggerate the problem.
+excellent|s|mükemmel|Your pronunciation is excellent.
+exhausted|s|bitkin|We were exhausted after the climb.
+existence|i|varoluş|Some people doubt the existence of aliens.
+extraordinary|s|olağanüstü|She has an extraordinary memory.
+fascinating|s|büyüleyici|The documentary was fascinating.
+fatigue|i|yorgunluk|Lack of sleep causes fatigue.
+flexible|s|esnek|My working hours are flexible.
+fluorescent|s|floresan|The room was lit by fluorescent lamps.
+frequently|z|sık sık|He frequently travels to Germany.
+genuine|s|gerçek, samimi|The painting is genuine.
+gorgeous|s|muhteşem|You look gorgeous in that dress.
+gradually|z|yavaş yavaş|The weather gradually improved.
+grammar|i|dil bilgisi|English grammar can be tricky.
+guardian|i|veli, koruyucu|A parent or guardian must sign the form.
+hesitate|f|tereddüt etmek|Do not hesitate to ask questions.
+hypothesis|i|hipotez|The results support our hypothesis.
+independent|s|bağımsız|She is an independent woman.
+inevitable|s|kaçınılmaz|Change is inevitable.
+influence|i|etki|Music has a strong influence on mood.
+innocent|s|masum|The court found him innocent.
+intelligence|i|zekâ|Artificial intelligence is changing the world.
+interpret|f|yorumlamak|How do you interpret this poem?
+interrupt|f|sözünü kesmek|Please do not interrupt me.
+irrelevant|s|ilgisiz, konu dışı|His comment was irrelevant.
+jealous|s|kıskanç|He is jealous of his brother.
+leisure|i|boş zaman|I read books in my leisure time.
+literature|i|edebiyat|She teaches Turkish literature.
+maintenance|i|bakım|The lift is closed for maintenance.
+manufacture|f|üretmek|They manufacture car parts.
+marriage|i|evlilik|Their marriage lasted fifty years.
+mathematics|i|matematik|Mathematics is the language of nature.
+mediterranean|s|Akdeniz'e ait|I love Mediterranean food.
+millennium|i|bin yıl|A new millennium began in 2001.
+miniature|i|minyatür|He built a miniature of the ship.
+miscellaneous|s|çeşitli|The box is full of miscellaneous items.
+mischievous|s|yaramaz|The mischievous boy hid the keys.
+necessary|s|gerekli|It is necessary to wear a helmet.
+negotiate|f|müzakere etmek|They agreed to negotiate the price.
+nuisance|i|baş belası|The mosquitoes are a real nuisance.
+obedient|s|itaatkâr|The obedient dog sat down.
+occasionally|z|ara sıra|We occasionally eat out.
+occurrence|i|olay, meydana gelme|Snow is a rare occurrence here.
+opportunity|i|fırsat|This is a great opportunity.
+parallel|s|paralel|The two lines are parallel.
+parliament|i|parlamento|The parliament passed the law.
+particularly|z|özellikle|I particularly like this song.
+permanent|s|kalıcı|She found a permanent job.
+persuade|f|ikna etmek|I will persuade him to come.
+phenomenon|i|olgu, fenomen|Lightning is a natural phenomenon.
+philosophy|i|felsefe|Philosophy asks difficult questions.
+possession|i|sahiplik, mülk|The ring is her most valuable possession.
+prejudice|i|ön yargı|We must fight against prejudice.
+privilege|i|ayrıcalık|It is a privilege to be here.
+procedure|i|prosedür, işlem|Follow the safety procedure.
+pronunciation|i|telaffuz|Her pronunciation is very clear.
+psychology|i|psikoloji|He is studying psychology.
+questionnaire|i|anket|Please fill in the questionnaire.
+recommend|f|önermek|I recommend this book to everyone.
+reference|i|kaynak, referans|Add a reference at the end of your essay.
+relevant|s|ilgili|Only include relevant details.
+religious|s|dini|Religious buildings are often beautiful.
+responsibility|i|sorumluluk|Having a pet is a big responsibility.
+rhythm|i|ritim|The drummer kept the rhythm.
+schedule|i|program, takvim|The bus is running on schedule.
+sculpture|i|heykel|The sculpture is made of marble.
+significant|s|önemli, kayda değer|There was a significant change.
+sincerely|z|içtenlikle|I sincerely hope you succeed.
+souvenir|i|hatıra eşyası|I bought a souvenir from Paris.
+spectacular|s|görkemli|The view was spectacular.
+sufficient|s|yeterli|We have sufficient food for a week.
+surveillance|i|gözetim|The building is under surveillance.
+technique|i|teknik|The artist used a new technique.
+thorough|s|kapsamlı, titiz|The police made a thorough search.
+tournament|i|turnuva|Sixteen students joined the tournament.
+tremendous|s|muazzam|It was a tremendous success.
+unanimous|s|oy birliğiyle|The jury reached a unanimous decision.
+unfortunately|z|ne yazık ki|Unfortunately, we lost the match.
+vacuum|i|vakum, boşluk|Sound cannot travel in a vacuum.
+vehicle|i|araç|An electric vehicle makes little noise.
+villain|i|kötü karakter|The villain escapes at the end.
+# uzman
+abbreviation|i|kısaltma|The abbreviation of doctor is Dr.
+aberration|i|sapma, anormallik|The error was an aberration, not a pattern.
+abhorrent|s|tiksindirici|Violence is abhorrent to her.
+acquiesce|f|ses çıkarmadan razı olmak|He had to acquiesce to their demands.
+aficionado|i|tutkun, meraklı|She is an aficionado of jazz.
+ambiguous|s|belirsiz, çok anlamlı|The ending of the novel is ambiguous.
+anachronism|i|zaman yanlışlığı|A watch in ancient Rome is an anachronism.
+antithesis|i|antitez, tam karşıtı|Greed is the antithesis of generosity.
+apocalypse|i|kıyamet|The film is set after the apocalypse.
+apprentice|i|çırak|The apprentice learned from the master.
+archaeology|i|arkeoloji|Göbeklitepe changed archaeology forever.
+archipelago|i|takımada|Indonesia is a huge archipelago.
+asphyxiate|f|boğmak, havasız bırakmak|Thick smoke can asphyxiate a person.
+asthma|i|astım|He uses an inhaler for his asthma.
+bankruptcy|i|iflas|The company declared bankruptcy.
+belligerent|s|kavgacı|The belligerent player was sent off.
+bibliography|i|kaynakça|List your sources in the bibliography.
+bourgeois|s|burjuva|He mocked their bourgeois lifestyle.
+boutique|i|butik|She owns a small boutique.
+bouquet|i|çiçek buketi|He brought her a bouquet of roses.
+buoyant|s|yüzebilen; neşeli|Cork is a buoyant material.
+bureaucracy|i|bürokrasi|The bureaucracy slowed everything down.
+camaraderie|i|dostluk, yoldaşlık|There is great camaraderie in the team.
+camouflage|i|kamuflaj|The lizard uses camouflage to hide.
+cantankerous|s|huysuz|The cantankerous old man shouted at us.
+cappuccino|i|kapuçino|She ordered a cappuccino.
+charlatan|i|şarlatan|The so-called healer was a charlatan.
+chauffeur|i|özel şoför|The chauffeur opened the door.
+choreography|i|koreografi|The choreography was breathtaking.
+chrysanthemum|i|krizantem, kasımpatı|A white chrysanthemum stood in the vase.
+colloquial|s|konuşma diline özgü|The word is colloquial, not formal.
+connoisseur|i|uzman, ehil kişi|He is a connoisseur of fine art.
+conscientious|s|vicdanlı, özenli|She is a conscientious worker.
+conundrum|i|bilmece, muamma|Scientists are trying to solve the conundrum.
+cryptocurrency|i|kripto para|The value of the cryptocurrency fell sharply.
+daguerreotype|i|dagerreyotipi (eski fotoğraf)|The museum has a daguerreotype from 1845.
+deciduous|s|yaprak döken|Oak trees are deciduous.
+dichotomy|i|ikiye ayrılma, ikilik|There is a dichotomy between theory and practice.
+dilapidated|s|harap, köhne|They repaired the dilapidated house.
+diphthong|i|ikili ünlü, diftong|The word coin contains a diphthong.
+ecstasy|i|kendinden geçme, coşku|The fans were in ecstasy after the goal.
+effervescent|s|köpüren; neşeli|He drank an effervescent vitamin tablet in water.
+eloquent|s|güzel konuşan, etkili|She gave an eloquent speech.
+entomology|i|böcek bilimi|Entomology is the study of insects.
+ephemeral|s|geçici, kısa ömürlü|Fame can be ephemeral.
+epitome|i|en iyi örnek, simge|He is the epitome of good manners.
+etiquette|i|görgü kuralları|Learn the etiquette of formal dinners.
+eucalyptus|i|okaliptüs|Koalas eat eucalyptus leaves.
+euphoria|i|aşırı mutluluk|The victory caused national euphoria.
+exacerbate|f|kötüleştirmek|Shouting will only exacerbate the problem.
+exhilarating|s|heyecan verici|The ride was exhilarating.
+facetious|s|yersiz şaka yapan|He made a facetious remark during the meeting.
+fahrenheit|i|fahrenhayt|Water boils at 212 degrees Fahrenheit.
+fallacious|s|yanıltıcı, hatalı|His conclusion was based on fallacious reasoning.
+flamboyant|s|gösterişli|The singer wore a flamboyant costume.
+gargantuan|s|devasa|They faced a gargantuan task.
+gauge|i|gösterge, ölçer|The fuel gauge shows empty.
+gnocchi|i|İtalyan patates hamuru|We ordered gnocchi with tomato sauce.
+grandiloquent|s|tumturaklı, ağdalı|His grandiloquent speech bored the crowd.
+guerrilla|i|gerilla|The guerrilla fighters hid in the hills.
+haphazard|s|gelişigüzel|The books were arranged in a haphazard way.
+hierarchy|i|hiyerarşi|There is a clear hierarchy in the army.
+hieroglyphics|i|hiyeroglif yazısı|The walls were covered with hieroglyphics.
+hippopotamus|i|su aygırı|The hippopotamus spends the day in water.
+hygiene|i|hijyen|Good hygiene prevents illness.
+hypocrisy|i|ikiyüzlülük|The article exposed the hypocrisy of the leaders.
+idiosyncrasy|i|kişiye özgü tuhaflık|Tapping the table is his idiosyncrasy.
+impeccable|s|kusursuz|Her manners are impeccable.
+incandescent|s|akkor, ışık saçan|Incandescent bulbs waste a lot of energy.
+inconspicuous|s|göze çarpmayan|He tried to look inconspicuous.
+indigenous|s|yerli|The kangaroo is indigenous to Australia.
+infinitesimal|s|son derece küçük|The difference is infinitesimal.
+inoculate|f|aşılamak|Nurses will inoculate the villagers.
+iridescent|s|yanardöner|The beetle has iridescent wings.
+itinerary|i|gezi programı|Our itinerary includes three cities.
+juxtaposition|i|yan yana koyma|The juxtaposition of old and new is striking.
+kaleidoscope|i|kaleydoskop, çiçek dürbünü|The market was a kaleidoscope of colours.
+labyrinth|i|labirent|They got lost in the labyrinth.
+lackadaisical|s|gevşek, isteksiz|His lackadaisical attitude annoyed the coach.
+lieutenant|i|teğmen|The lieutenant gave the order.
+liquefy|f|sıvılaştırmak|High pressure can liquefy the gas.
+logarithm|i|logaritma|The logarithm of one is zero.
+magnanimous|s|yüce gönüllü|She was magnanimous in victory.
+mayonnaise|i|mayonez|Add a spoonful of mayonnaise.
+metamorphosis|i|başkalaşım|A caterpillar goes through metamorphosis.
+mnemonic|i|hatırlatıcı, bellek ipucu|She used a mnemonic to learn the planets.
+narcissistic|s|narsist, öz sever|His narcissistic behaviour drove friends away.
+nauseous|s|midesi bulanan|The smell made me nauseous.
+nocturnal|s|gece etkin olan|Owls are nocturnal birds.
+nonchalant|s|umursamaz|He gave a nonchalant shrug.
+obsolete|s|modası geçmiş, eskimiş|Floppy disks are obsolete.
+omniscient|s|her şeyi bilen|The story has an omniscient narrator.
+onomatopoeia|i|yansıma sözcük|The word buzz is an example of onomatopoeia.
+ophthalmologist|i|göz doktoru|The ophthalmologist examined her eyes.
+oscillate|f|salınmak|The pendulum will oscillate for hours.
+paradigm|i|paradigma, örnek model|The discovery created a new paradigm.
+paraphernalia|i|araç gereç, takım taklavat|The garage was full of fishing paraphernalia.
+perseverance|i|azim|Perseverance is the key to success.
+pharaoh|i|firavun|The pharaoh was buried in a pyramid.
+pharmaceutical|s|eczacılıkla ilgili|She works for a pharmaceutical company.
+photosynthesis|i|fotosentez|Plants make food by photosynthesis.
+picturesque|s|pitoresk, resim gibi|We stayed in a picturesque village.
+pneumonia|i|zatürre|He was in hospital with pneumonia.
+precipitation|i|yağış|The region gets little precipitation.
+prerogative|i|ayrıcalık, yetki|Changing the rules is the director's prerogative.
+prestigious|s|saygın|He studies at a prestigious university.
+pseudonym|i|takma ad|The author writes under a pseudonym.
+psychiatrist|i|psikiyatrist|The psychiatrist listened carefully.
+quarantine|i|karantina|The ship was held in quarantine.
+queue|i|kuyruk, sıra|There was a long queue at the bank.
+quintessential|s|en tipik|It is the quintessential summer song.
+reconnaissance|i|keşif|The drone was sent on reconnaissance.
+reminiscent|s|anımsatan|The smell is reminiscent of my childhood.
+rendezvous|i|buluşma|They arranged a rendezvous by the river.
+repertoire|i|repertuvar|The pianist has a wide repertoire.
+rheumatism|i|romatizma|Cold weather makes her rheumatism worse.
+rhinoceros|i|gergedan|The rhinoceros has thick skin.
+sacrilegious|s|kutsala saygısız|Some people found the painting sacrilegious.
+schizophrenia|i|şizofreni|New drugs help people with schizophrenia.
+silhouette|i|siluet|I saw his silhouette at the window.
+soliloquy|i|tirat, kendi kendine konuşma|Hamlet's soliloquy is world famous.
+sovereignty|i|egemenlik|Sovereignty belongs to the nation.
+subterranean|s|yer altı|They discovered a subterranean city.
+surreptitious|s|gizlice yapılan|She took a surreptitious look at her phone.
+susceptible|s|duyarlı, yatkın|Children are susceptible to colds.
+symbiosis|i|ortak yaşam|Bees and flowers live in symbiosis.
+thermodynamics|i|termodinamik|Energy is conserved, according to thermodynamics.
+trigonometry|i|trigonometri|Sine and cosine are used in trigonometry.
+ubiquitous|s|her yerde bulunan|Smartphones are now ubiquitous.
+unconscionable|s|vicdansızca|The delay was unconscionable.
+vengeance|i|intikam|He swore vengeance on his enemies.
+ventriloquist|i|vantrilok|The ventriloquist made the puppet talk.
+vicissitude|i|hayatın iniş çıkışı|The family survived every vicissitude of life.
+whimsical|s|kaprisli, tuhaf ve hoş|The book has whimsical drawings.
+xylophone|i|ksilofon|The child hit the xylophone with a stick.
+zucchini|i|kabak|Fry the zucchini in olive oil.

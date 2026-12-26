@@ -1,0 +1,49 @@
+{
+  "name": "kfl-spelling-bee",
+  "productName": "KFL Spelling Bee",
+  "version": "1.0.0",
+  "description": "Kocaeli Fen Lisesi Spelling Bee turnuva uygulaması",
+  "author": "Orhan Tahir Özata",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/core.test.js",
+    "dist": "electron-builder --win --x64 --publish never",
+    "test:uygulama": "node test/uygulama.js"
+  },
+  "build": {
+    "appId": "tr.kocaelifenlisesi.spellingbee",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "electronLanguages": [
+      "tr",
+      "en-US"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "KFL-Spelling-Bee.exe"
+    }
+  },
+  "dependencies": {
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@fontsource-variable/figtree": "^6.0.0",
+    "@fontsource/zilla-slab": "^6.0.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "playwright-core": "^1.66.1"
+  }
+}
