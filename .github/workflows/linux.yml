@@ -46,7 +46,7 @@ jobs:
       - name: AppImage açılıyor mu
         run: |
           chmod +x dist/*${{ matrix.app }}.AppImage
-          xvfb-run -a sh -c 'APPIMAGE_EXTRACT_AND_RUN=1 timeout 20 ./dist/KFL-Spelling-Bee-linux-${{ matrix.app }}.AppImage --user-data-dir=/tmp/ai & sleep 14; pgrep -af "type=renderer.*tmp/ai|tmp/ai.*type=renderer"'
+          xvfb-run -a sh -c 'APPIMAGE_EXTRACT_AND_RUN=1 timeout 20 ./dist/KFL-Spelling-Bee-linux-${{ matrix.app }}.AppImage --user-data-dir=/tmp/ai & sleep 14; pgrep -af "^[^ ]*kfl-spelling-bee --[t]ype=renderer"'
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "ekran-${{ matrix.deb }}", path: /tmp/kfl-*/sh/*.png }

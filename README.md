@@ -1,12 +1,30 @@
 # Kocaeli Fen Lisesi Spelling Bee
 
-Öğrenci düellolarıyla oynanan İngilizce heceleme turnuvası için Windows uygulaması.
+Öğrenci düellolarıyla oynanan İngilizce heceleme turnuvası için Windows ve Linux uygulaması.
 
 ## İndirme
+
+### Windows
 
 **[KFL-Spelling-Bee.exe dosyasını indir](https://github.com/orhantahirozata-cmyk/kfl-spelling-bee/releases/latest/download/KFL-Spelling-Bee.exe)** ve çift tıkla. Kurulum ve internet gerekmez (Windows 10/11, 64 bit).
 
 Windows "bilgisayarınızı korudu" uyarısı verirse **Ek bilgi → Yine de çalıştır** seçilir. Uygulama ücretli bir imza sertifikasıyla imzalanmadığı için bu uyarı çıkar.
+
+### Linux
+
+| Bilgisayar | Dosya |
+|---|---|
+| Raspberry Pi 4 / 5 (64 bit Raspberry Pi OS) | [KFL-Spelling-Bee-linux-arm64.deb](https://github.com/orhantahirozata-cmyk/kfl-spelling-bee/releases/latest/download/KFL-Spelling-Bee-linux-arm64.deb) |
+| Normal bilgisayar (Pardus, Debian, Ubuntu, Mint) | [KFL-Spelling-Bee-linux-amd64.deb](https://github.com/orhantahirozata-cmyk/kfl-spelling-bee/releases/latest/download/KFL-Spelling-Bee-linux-amd64.deb) |
+| Diğer Linux sistemleri, kurulumsuz | [x86_64 AppImage](https://github.com/orhantahirozata-cmyk/kfl-spelling-bee/releases/latest/download/KFL-Spelling-Bee-linux-x86_64.AppImage), [arm64 AppImage](https://github.com/orhantahirozata-cmyk/kfl-spelling-bee/releases/latest/download/KFL-Spelling-Bee-linux-arm64.AppImage) |
+
+`.deb` dosyasını indirdiğiniz klasörde terminal açıp kurun, sonra menüden **KFL Spelling Bee**'yi açın:
+
+```bash
+sudo apt install ./KFL-Spelling-Bee-linux-arm64.deb
+```
+
+Normal bilgisayarda komuttaki dosya adı `KFL-Spelling-Bee-linux-amd64.deb` olur. 32 bit sistemlerde çalışmaz.
 
 ## Kullanım
 
